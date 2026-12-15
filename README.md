@@ -1,26 +1,23 @@
-# Сайт-визитка Радмира Шагаретдинова
+# Сайт-визитка Радмира
 
-Персональный сайт-визитка, созданный с использованием HTML и CSS.
-
-## О проекте
-
-Сайт содержит информацию обо мне, моих навыках, учебе, практическом опыте и контактах.
+Персональный сайт-визитка Шагаретдинова Радмира.
 
 ## Технологии
 
 - HTML5
 - CSS3
 
-## Запуск проекта
+## Запуск
 
-Скачайте репозиторий и откройте файл `index.html` в браузере.
+Откройте файл `index.html` в браузере.
 
-## Сайт
+## Публикация
 
-[Открыть сайт](https://radmir312.github.io/radmir-portfolio/)
+Сайт размещается на GitHub Pages:
+https://radmir312.github.io/radmir-portfolio/
 
 ## Контакты
 
-- Email: [radmir07radmir@gmail.com](mailto:radmir07radmir@gmail.com)
-- GitHub: [Radmir312](https://github.com/Radmir312)
-- Telegram: [@lilhikiray](https://t.me/lilhikiray)
+- Email: radmir07radmir@gmail.com
+- GitHub: https://github.com/Radmir312
+- Telegram: https://t.me/lilhikiray
